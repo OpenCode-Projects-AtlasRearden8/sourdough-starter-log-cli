@@ -1,0 +1,6 @@
+Problem: Home sourdough bakers lose track of why a loaf worked, because a feeding noted on a paper scrap ("fed 1:5:5 at 9pm, kitchen 68F, doubled by 7am, baked Saturday, dense crumb") never connects to the bake result two days later.
+Who: Beginner-to-intermediate home sourdough bakers who bake 1-4 loaves a month and keep notes on phones, index cards, and recipe apps that do not talk to each other.
+Today: They scroll back through camera roll photos, half-written notes-app entries, and chat messages to guess what hydration or kitchen temperature produced last month's good loaf, then repeat the bake blindly and get inconsistent results.
+Alternatives: (1) Generic recipe apps like MyRecipeBox or Paprika store the recipe but not per-feeding observations or rise-time-to-outcome correlation; (2) spreadsheet templates require manual chart-building and do not compute timing suggestions or summarize changes.
+Why this wins: A local-first CLI logs feedings (ratio, hydration, room temp, rise hours) and bake outcomes (crumb, oven spring, score), then computes plain-language timing suggestions from the user's own past bakes and exports clean Markdown/CSV, with an optional local-LLM summary via an OpenAI-compatible endpoint.
+VERDICT: BUILD
